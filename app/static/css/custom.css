@@ -1,7 +1,7 @@
 :root {
     --sm-night: #1E1B4B;       /* Biru Langit Malam (Keunguan Pekat) */
     --sm-twilight: #312E81;    /* Biru Ungu Senja */
-    --sm-sun: #FFD60A;         /* Kuning Keemasan Matahari Cerah (Lebih Kuning, Bukan Oranye) */
+    --sm-sun: #FFD60A;         /* Kuning Keemasan Matahari Cerah */
     --sm-sun-hover: #EAB308;   /* Kuning Emas Matang saat Hover */
     --sm-day-bg: #F8F9FC;      /* Putih Sejuk Siang (Background) */
     --sm-white: #FFFFFF;       /* Putih Murni (Card) */
@@ -13,10 +13,10 @@ body {
     color: #1E293B;
 }
 
-/* Font Khusus Judul Brand & Kuliner */
+/* Font Khusus Judul Brand & Kuliner (Bricolage Grotesque) */
 .brand-font {
-    font-family: 'Fraunces', Georgia, serif;
-    letter-spacing: -0.02em;
+    font-family: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.025em;
 }
 
 /* Font Monospace untuk Harga, ID Pesanan & Struk Kasir */
@@ -129,7 +129,7 @@ body {
     min-height: 2.6em;
 }
 
-/* Quick-Filter Category Pills (Sudah diperbaiki kontras Normal, Hover & Active) */
+/* Quick-Filter Category Pills */
 .category-pill {
     white-space: nowrap;
     border-radius: 50rem;
